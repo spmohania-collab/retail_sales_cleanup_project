@@ -1,0 +1,77 @@
+snapshot_date,store,sku_id,product_name,category,on_hand_units,unit_cost_inr,unit_price_inr,reorder_point,last_sale_date,days_since_last_sale
+2026-11-15,Patna,SKU-1018,Screen Cleaning Kit,Accessories,6,70,249,10,2026/10/17,29
+2026-11-15,Gaya,SKU-1003,usb c cable 1m,Cables,34,90,299,5,2026/10/09,37
+2026-11-15,Gaya,SKU-1009,tempered glass guard,Mobile Accessories,26,40,199,5,2026/10/19,27
+2026-11-15,Ranchi,SKU-1009,tempered-glass-guard,Mobile Accessories,24,40,199,15,15-10-2026,31
+2026-11-15,Muzaffarpur,SKU-1005,20W Fast Charger,Chargers,58,350,899,10,2026/10/31,15
+2026-11-15,Gaya,SKU-1008,Bluetooth Neckband,Audio,16,650,1499,15,07-12-2026,-22
+2026-11-15,Ranchi,SKU-1013,Car Charger Dual Port,Auto Accessories,51,220,599,5,2026/10/19,27
+2026-11-15,Gaya,SKU-1015,laptop sleeve 15 inch,Laptop Accessories,17,300,799,5,2026/07/17,121
+2026-11-15,Ranchi,SKU-1001, Iphone 15 cover ,Mobile Accessories,8,180,499,15,2026/10/25,21
+2026-11-15,Patna,SKU-1004,USB-C Cable 2m,Cables,35,130,399,5,2026/07/07,131
+2026-11-15,Muzaffarpur,SKU-1017,Keyboard Combo,Computer Accessories,54,700,1599,10,17-07-2026,121
+2026-11-15,Gaya,SKU-1004,USB-C Cable 2m,Cables,42,130,399,10,23-10-2026,23
+2026-11-15,Gaya,SKU-1006,65w laptop charger,Chargers,25,900,1899,5,2026/10/16,30
+2026-11-15,Patna,SKU-1007,wireless earbuds pro,Audio,27,1200,2499,10,2026/06/05,163
+2026-11-15,Patna,SKU-1015,laptop sleeve 15 inch,Laptop Accessories,7,300,799,5,2026/11/05,10
+2026-11-15,Gaya,SKU-1011,PowerBank 20000mAh,Power,29,1400,2799,15,05-12-2026,-20
+2026-11-15,Ranchi,SKU-1014,Memory-Card-64GB,Storage,39,420,899,10,2026/10/21,25
+2026-11-15,Patna,SKU-1016,Wireless Mouse,Computer Accessories,26,350,899,5,24-10-2026,22
+2026-11-15,Patna,SKU-1008,Bluetooth-Neckband,Audio,15,650,1499,15,2026/10/29,17
+2026-11-15,Ranchi,SKU-1006,65W Laptop Charger,Chargers,30,900,1899,5,10-10-2026,36
+2026-11-15,Gaya,SKU-1014,memory card 64gb,Storage,25,420,899,15,,
+2026-11-15,Muzaffarpur,SKU-1004,usb c cable 2m,Cables,10,130,399,10,24-10-2026,22
+2026-11-15,Ranchi,SKU-1008,bluetooth neckband,Audio,6,650,1499,10,2026/10/10,36
+2026-11-15,Patna,SKU-1003,usb-c-cable-1m,Cables,33,90,299,5,2026/12/06,-21
+2026-11-15,Ranchi,SKU-1001, Iphone 15 cover ,Mobile Accessories,8,180,499,15,2026/10/25,21
+2026-11-15,Ranchi,SKU-1016,WIRELESS-MOUSE,Computer Accessories,21,350,899,15,26-10-2026,20
+2026-11-15,Muzaffarpur,SKU-1011,power bank 20000mah,Power,21,1400,2799,15,,
+2026-11-15,Gaya,SKU-1010,power bank 10000mah,Power,48,850,1799,5,2026/12/08,-23
+2026-11-15,Gaya,SKU-1017,Keyboard Combo,Computer Accessories,35,700,1599,15,10-09-2026,66
+2026-11-15,Patna,SKU-1009,Tempered Glass Guard,Mobile Accessories,15,40,199,15,05-12-2026,-20
+2026-11-15,Gaya,SKU-1013,car charger dual port,Auto Accessories,31,220,599,5,05-10-2026,41
+2026-11-15,Ranchi,SKU-1015,Laptop Sleeve 15 inch,Laptop Accessories,18,300,799,10,2026/10/24,22
+2026-11-15,Muzaffarpur,SKU-1010,power bank 10000mah,Power,22,850,1799,10,2026/12/09,-24
+2026-11-15,Patna,SKU-1006,65W Laptop Charger,Chargers,23,900,1899,10,2026/10/26,20
+2026-11-15,Ranchi,SKU-1004,USB-C-CABLE-2M,Cables,54,130,399,15,2026/10/28,18
+2026-11-15,Ranchi,SKU-1012,SMARTWATCH-LITE,Wearables,22,1600,3299,10,2026/08/04,103
+2026-11-15,Muzaffarpur,SKU-1009,tempered-glass-guard,Mobile Accessories,33,40,199,10,27-10-2026,19
+2026-11-15,Muzaffarpur,SKU-1013,car charger dual port,Auto Accessories,14,220,599,10,09-12-2026,-24
+2026-11-15,Ranchi,SKU-1018,screen cleaning kit,Accessories,54,70,249,15,27-10-2026,19
+2026-11-15,Patna,SKU-1005,20W FAST CHARGER,Chargers,43,350,899,15,2026/10/26,20
+2026-11-15,Ranchi,SKU-1011,PowerBank 20000mAh,Power,51,1400,2799,5,2026/10/25,21
+2026-11-15,Muzaffarpur,SKU-1002,SAMSUNG-S24-COVER,Mobile Accessories,8,160,449,15,2026/10/20,26
+2026-11-15,Muzaffarpur,SKU-1004,usb c cable 2m,Cables,10,130,399,10,24-10-2026,22
+2026-11-15,Ranchi,SKU-1010,POWER BANK 10000MAH,Power,32,850,1799,15,2026/10/23,23
+2026-11-15,Muzaffarpur,SKU-1014,memory card 64gb,Storage,40,420,899,10,2026/11/07,8
+2026-11-15,Patna,SKU-1014,Memory-Card-64GB,Storage,28,420,899,15,17-10-2026,29
+2026-11-15,Muzaffarpur,SKU-1015,Laptop Sleeve 15 inch,Laptop Accessories,29,300,799,15,31-07-2026,107
+2026-11-15,Patna,SKU-1017,keyboard combo,Computer Accessories,57,700,1599,15,2026/09/11,65
+2026-11-15,Patna,SKU-1010,POWER BANK 10000MAH,Power,28,850,1799,15,20-10-2026,26
+2026-11-15,Ranchi,SKU-1003,USB C Cable 1M,Cables,18,90,299,5,2026/12/08,-23
+2026-11-15,Gaya,SKU-1002,SAMSUNG-S24-COVER,Mobile Accessories,48,160,449,10,2026/10/27,19
+2026-11-15,Ranchi,SKU-1002,SAMSUNG-S24-COVER,Mobile Accessories,29,160,449,5,18-10-2026,28
+2026-11-15,Patna,SKU-1012,smartwatch lite,Wearables,40,1600,3299,15,2026/10/12,34
+2026-11-15,Gaya,SKU-1018,SCREEN-CLEANING-KIT,Accessories,32,70,249,5,09-08-2026,98
+2026-11-15,Patna,SKU-1002,samsung s24 cover,Mobile Accessories,56,160,449,15,2026/10/23,23
+2026-11-15,Muzaffarpur,SKU-1018,SCREEN-CLEANING-KIT,Accessories,32,70,249,10,29-06-2026,139
+2026-11-15,Gaya,SKU-1001, Iphone 15 cover ,Mobile Accessories,28,180,499,15,19-10-2026,27
+2026-11-15,Patna,SKU-1013,CAR-CHARGER-DUAL-PORT,Auto Accessories,44,220,599,15,2026/10/06,40
+2026-11-15,Muzaffarpur,SKU-1008,Bluetooth Neckband,Audio,58,650,1499,10,2026/10/01,45
+2026-11-15,Ranchi,SKU-1007,wireless earbuds pro,Audio,57,1200,2499,5,21-10-2026,25
+2026-11-15,Gaya,SKU-1012,Smartwatch Lite,Wearables,53,1600,3299,5,2026/10/27,19
+2026-11-15,Patna,SKU-1004,USB-C Cable 2m,Cables,35,130,399,5,2026/07/07,131
+2026-11-15,Patna,SKU-1011,PowerBank 20000mAh,Power,57,1400,2799,10,23-10-2026,23
+2026-11-15,Gaya,SKU-1007,wireless earbuds pro,Audio,37,1200,2499,10,2026/10/23,23
+2026-11-15,Muzaffarpur,SKU-1016,WIRELESS-MOUSE,Computer Accessories,12,350,899,15,23-10-2026,23
+2026-11-15,Muzaffarpur,SKU-1007,WIRELESS-EARBUDS-PRO,Audio,8,1200,2499,5,2026/10/18,28
+2026-11-15,Patna,SKU-1001,iPhone 15 Cover,Mobile Accessories,43,180,499,5,29-10-2026,17
+2026-11-15,Gaya,SKU-1016,wireless mouse,Computer Accessories,41,350,899,15,17-09-2026,59
+2026-11-15,Ranchi,SKU-1005,20w-fast-charger,Chargers,13,350,899,15,05-12-2026,-20
+2026-11-15,Muzaffarpur,SKU-1006,65W Laptop Charger,Chargers,46,900,1899,5,2026/10/13,33
+2026-11-15,Ranchi,SKU-1017,KEYBOARD-COMBO,Computer Accessories,40,700,1599,15,29-10-2026,17
+2026-11-15,Gaya,SKU-1002,SAMSUNG-S24-COVER,Mobile Accessories,48,160,449,10,2026/10/27,19
+2026-11-15,Muzaffarpur,SKU-1012,SMARTWATCH-LITE,Wearables,38,1600,3299,5,28-10-2026,18
+2026-11-15,Gaya,SKU-1005,20W Fast Charger,Chargers,6,350,899,5,23-07-2026,115
+2026-11-15,Muzaffarpur,SKU-1003,usb-c-cable-1m,Cables,6,90,299,5,21-10-2026,25
+2026-11-15,Muzaffarpur,SKU-1001,IPHONE 15 COVER,Mobile Accessories,44,180,499,15,2026/11/10,5
