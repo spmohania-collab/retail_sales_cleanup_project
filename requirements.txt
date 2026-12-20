@@ -3,3 +3,4 @@ duckdb
 streamlit
 altair
 plotly
+numpy>=2.0.0
